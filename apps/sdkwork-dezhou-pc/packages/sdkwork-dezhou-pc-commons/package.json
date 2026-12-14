@@ -5,8 +5,15 @@
   "main": "./src/index.tsx",
   "module": "./src/index.tsx",
   "types": "./src/index.tsx",
-  "exports": { ".": { "import": "./src/index.tsx", "types": "./src/index.tsx" } },
-  "scripts": { "typecheck": "tsc --noEmit" },
+  "exports": {
+    ".": {
+      "import": "./src/index.tsx",
+      "types": "./src/index.tsx"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
   "dependencies": {
     "clsx": "^2.1.1",
     "lucide-react": "^0.546.0",
@@ -14,7 +21,7 @@
   },
   "devDependencies": {
     "@types/react": "^19.0.10",
-    "react": "^19.0.0",
+    "react": "^19.3.1",
     "typescript": "~5.8.2"
   }
 }
