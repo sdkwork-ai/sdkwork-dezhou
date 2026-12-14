@@ -16,8 +16,6 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
     "sdkwork-dezhou-pc-commons": "workspace:*",
     "sdkwork-dezhou-pc-dashboard": "workspace:*"
   },
@@ -31,5 +29,9 @@
     "role": "shell",
     "domain": "game",
     "capability": "table"
+  },
+  "peerDependencies": {
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
   }
 }
