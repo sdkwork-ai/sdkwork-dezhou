@@ -75,8 +75,8 @@
   },
   "surfaces": {
     "sdkwork-dezhou-pc": {
-      "deployApplicationId": "390908533320716288",
-      "deployApplicationUuid": "b35d3a2c-ae55-40fc-bc8d-d3caaef42e74"
+      "deployApplicationId": "396338810201313280",
+      "deployApplicationUuid": "5b55ff68-d97f-4d4b-a768-c546f9c7a4f6"
     }
   },
   "tokens": {
@@ -86,7 +86,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390908533337493504",
-    "deployApplicationUuid": "df701e09-415f-4d14-90eb-69e59784ba0a"
+    "deployApplicationId": "396338809807048704",
+    "deployApplicationUuid": "ee994248-e2bc-44a3-a6c4-aceb5c85bb8a"
   }
 }
