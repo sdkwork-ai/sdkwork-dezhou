@@ -28,35 +28,4 @@ CREATE TABLE IF NOT EXISTS dezhou_table (
   UNIQUE (tenant_id, organization_id, table_code)
 );
 
-CREATE TABLE IF NOT EXISTS dezhou_seat (
-  id TEXT PRIMARY KEY,
-  uuid TEXT NOT NULL UNIQUE,
-  tenant_id TEXT NOT NULL,
-  organization_id TEXT NOT NULL DEFAULT '0',
-  table_id TEXT NOT NULL,
-  seat_no INTEGER NOT NULL,
-  user_id TEXT,
-  chip_count BIGINT NOT NULL DEFAULT 0,
-  status TEXT NOT NULL DEFAULT 'empty',
-  created_at TEXT NOT NULL,
-  updated_at TEXT NOT NULL,
-  UNIQUE (tenant_id, table_id, seat_no)
-);
-
-CREATE TABLE IF NOT EXISTS dezhou_hand (
-  id TEXT PRIMARY KEY,
-  uuid TEXT NOT NULL UNIQUE,
-  tenant_id TEXT NOT NULL,
-  organization_id TEXT NOT NULL DEFAULT '0',
-  table_id TEXT NOT NULL,
-  hand_no INTEGER NOT NULL,
-  pot_amount BIGINT NOT NULL DEFAULT 0,
-  winner_user_id TEXT,
-  status TEXT NOT NULL DEFAULT 'completed',
-  recorded_at TEXT NOT NULL,
-  UNIQUE (tenant_id, table_id, hand_no)
-);
-
 CREATE INDEX IF NOT EXISTS idx_dezhou_table_tenant_status ON dezhou_table (tenant_id, status);
-CREATE INDEX IF NOT EXISTS idx_dezhou_seat_table_status ON dezhou_seat (table_id, status);
-CREATE INDEX IF NOT EXISTS idx_dezhou_hand_table_recorded ON dezhou_hand (table_id, recorded_at DESC);
