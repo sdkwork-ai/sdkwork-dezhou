@@ -2,8 +2,11 @@
   "schemaVersion": 1,
   "kind": "sdkwork.database.table-registry",
   "tables": [
-    { "table_name": "dezhou_table", "owner": "dezhou-platform", "compliance_level": "L2", "lifecycle_status": "active" },
-    { "table_name": "dezhou_seat", "owner": "dezhou-platform", "compliance_level": "L2", "lifecycle_status": "active" },
-    { "table_name": "dezhou_hand", "owner": "dezhou-platform", "compliance_level": "L2", "lifecycle_status": "active" }
+    {
+      "table_name": "dezhou_table",
+      "owner": "dezhou-platform",
+      "compliance_level": "L2",
+      "lifecycle_status": "active"
+    }
   ]
 }

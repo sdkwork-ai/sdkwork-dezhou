@@ -12,9 +12,3 @@ tables:
   - name: dezhou_table
     lifecycle_status: active
     owner: dezhou-platform
-  - name: dezhou_seat
-    lifecycle_status: active
-    owner: dezhou-platform
-  - name: dezhou_hand
-    lifecycle_status: active
-    owner: dezhou-platform
