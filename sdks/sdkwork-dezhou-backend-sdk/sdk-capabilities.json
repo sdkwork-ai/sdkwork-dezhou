@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:851ba56a00c35ab4a46f049c38a2444125f2ff1a1f60d07fecbc300ad402aefd",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-dezhou-backend-sdk",
+  "sdkName": "sdkwork-dezhou-backend-sdk",
+  "title": "SDKWork Dezhou Backend API SDK",
+  "sdkOwner": "sdkwork-dezhou",
+  "apiAuthority": "sdkwork-dezhou-backend-api",
+  "apiPrefix": "/backend/v3/api",
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "SdkworkDezhouBackendClient",
+  "packageName": "@sdkwork/dezhou-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/dezhou-backend-sdk",
+      "transportPackageName": "sdkwork-dezhou-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-dezhou-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-dezhou-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-dezhou-backend-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/dezhou-backend-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dezhou.backend.dezhou.table",
+      "tag": "dezhou",
+      "operations": [
+        {
+          "operationId": "backend.dezhou.table.list",
+          "callPath": "dezhou.backend.dezhou.table.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/tables",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/dezhou-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-dezhou-backend-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": []
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
